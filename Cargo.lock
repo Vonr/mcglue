@@ -2608,7 +2608,7 @@ checksum = "47e1ffaa40ddd1f3ed91f717a33c8c0ee23fff369e3aa8772b9605cc1d22f4c3"
 
 [[package]]
 name = "mcglue"
-version = "0.1.27"
+version = "0.1.28"
 dependencies = [
  "bstr",
  "btoi",
