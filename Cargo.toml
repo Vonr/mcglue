@@ -48,8 +48,8 @@ iroh = ["dep:iroh", "dep:iroh-blobs", "dep:n0-future"]
 tokio-console = ["dep:console-subscriber"]
 
 [profile.release]
-opt-level = 3
-lto = "thin"
+opt-level = "z"
+lto = true
 debug = 0
 strip = true
 
