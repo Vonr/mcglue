@@ -104,7 +104,7 @@ jobs:
       run: |
         . "$HOME/.cargo/env"
         curl --proto '=https' --tlsv1.2 -LsSf https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.23.0/cargo-zigbuild-installer.sh | sh
-        cargo zigbuild --release --target ${{ matrix.target }}
+        cargo zigbuild --release --target ${{ matrix.target }} --locked
 
     - name: Select release path
       shell: bash
